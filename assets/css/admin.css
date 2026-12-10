@@ -1,0 +1,89 @@
+/* Styling for KM MCP Admin Panel in wp-admin */
+.km-mcp-wrap h1 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.km-mcp-content {
+    margin-top: 20px;
+}
+
+.km-mcp-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.km-card {
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-radius: 6px;
+    padding: 16px 20px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.km-card h3 {
+    margin-top: 0;
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #50575e;
+}
+
+.km-big-val {
+    font-size: 26px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 4px 0;
+    color: #1d2327;
+}
+
+.km-big-val.status-ok {
+    color: #00a32a;
+}
+
+.km-badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.km-badge-ok {
+    background: #e7f8e8;
+    color: #007017;
+    border: 1px solid #b7ebbc;
+}
+
+.km-badge-error {
+    background: #fcf0f1;
+    color: #d63638;
+    border: 1px solid #f5c6cb;
+}
+
+.km-badge-unknown {
+    background: #f0f0f1;
+    color: #50575e;
+    border: 1px solid #c3c4c7;
+}
+
+.km-tag {
+    display: inline-block;
+    padding: 1px 6px;
+    border-radius: 3px;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.tag-ro { background: #fff8e5; color: #b26200; border: 1px solid #f5d697; }
+.tag-rw { background: #e7f8e8; color: #007017; border: 1px solid #b7ebbc; }
+.tag-on { background: #e5f5fa; color: #0073aa; border: 1px solid #a8d7eb; }
+.tag-off { background: #f0f0f1; color: #646970; border: 1px solid #c3c4c7; }
+
+.km-mcp-form table th {
+    width: 220px;
+}
